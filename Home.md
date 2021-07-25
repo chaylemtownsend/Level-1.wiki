@@ -1,0 +1,9 @@
+What is the game
+
+How u win\lose
+
+What keys are used
+
+What vars, constants and functions are needed
+
+
